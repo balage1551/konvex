@@ -19,7 +19,6 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
     },
-    "./style.css": "./dist/index.css",
     "./package.json": "./package.json"
   },
   "scripts": {
